@@ -1,14 +1,8 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Prepared String Tension Lab Suite — Guitar (6–9 Str) & Bass (4–7 Str) String Tension Calculator, Multi-Scale, Newtone Custom, EverTune Zone 2 & Hipshot/Schaller CAD Saddle Notch Analyzer." />
-  <meta property="og:title" content="Prepared String Tension Lab Suite" />
-  <meta property="og:description" content="Professional Guitar & Bass String Tension Calculator with Multi-Scale, Newtone Custom, EverTune Zone 2, and Hipshot/Schaller CAD Saddle Notch Fit." />
-  <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#111214" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111214'/%3E%3Crect x='6' y='6' width='52' height='52' rx='10' fill='none' stroke='%23E5B23D' stroke-width='3'/%3E%3Ctext x='32' y='42' font-family='sans-serif' font-weight='800' font-size='28' text-anchor='middle' fill='%23E5B23D'%3ETL%3C/text%3E%3C/svg%3E" />
   <title>Prepared String Tension Lab Suite</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
@@ -249,29 +243,32 @@
     </section>
 
     <!-- Compact Single-Row Brand / Series Strip -->
-    <section class="studio-card rounded-2xl px-3.5 sm:px-4 py-2.5 flex flex-col xl:flex-row xl:items-center justify-between gap-2">
-      <label data-i18n="lblBrandSeries" class="text-[11px] font-semibold uppercase tracking-wider text-[#A5AAB6] whitespace-nowrap shrink-0">Brand / Series</label>
-      <div id="g_brandButtons" data-i18n-help="helpBrands" data-help="Brand / Series Engine: Switches the physics tension model and official per-string custom-builder gauge limits." class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 items-stretch gap-2 w-full xl:flex-1">
-        <button type="button" data-brand="daddario_exl" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
-          <span class="text-xs font-extrabold tracking-tight leading-tight whitespace-nowrap">D'Addario EXL</span>
-          <span class="flex flex-wrap items-center justify-center sm:justify-start gap-1">
-            <span class="px-1.5 py-0.5 rounded bg-[#B4FF00]/15 border border-[#B4FF00]/80 text-[10px] font-bold text-[#CCFF33] leading-none whitespace-nowrap" title="Ernie Ball Slinky Nickel Wound shares EXL static tension profile">≈ Ernie Ball</span>
-            <span class="px-1.5 py-0.5 rounded bg-[#FF7A00]/15 border border-[#FF8C1A]/85 text-[10px] font-bold text-[#FFB057] leading-none whitespace-nowrap" title="Elixir Optiweb/Nanoweb/Polyweb Electric shares EXL profile (MAE 0.50 lb; 8-str .054-.074w ~3-5% firmer)">≈ Elixir</span>
-          </span>
-        </button>
-        <button type="button" data-brand="daddario_nyxl" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
-          <span class="text-xs font-extrabold tracking-tight leading-tight whitespace-nowrap">D'Addario NYXL</span>
-        </button>
-        <button type="button" data-brand="otl" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
-          <span class="text-[11.5px] sm:text-xs font-extrabold tracking-tight leading-tight">The String Source</span>
-        </button>
-        <button type="button" data-brand="stringjoy" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
-          <span class="text-[11.5px] sm:text-xs font-extrabold tracking-tight leading-tight">Stringjoy (Signatures)</span>
-        </button>
-        <button type="button" data-brand="newtone" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
-          <span class="text-[11.5px] sm:text-xs font-extrabold tracking-tight leading-tight whitespace-nowrap">Newtone Custom</span>
-        </button>
+    <section class="studio-card rounded-2xl px-3.5 sm:px-4 py-2.5 space-y-2">
+      <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-2">
+        <label data-i18n="lblBrandSeries" class="text-[11px] font-semibold uppercase tracking-wider text-[#A5AAB6] whitespace-nowrap shrink-0">Brand / Series</label>
+        <div id="g_brandButtons" data-i18n-help="helpBrands" data-help="Brand / Series Engine: Switches the physics tension model and official per-string custom-builder gauge limits." class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 items-stretch gap-2 w-full xl:flex-1">
+          <button type="button" data-brand="daddario_exl" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
+            <span class="text-xs font-extrabold tracking-tight leading-tight whitespace-nowrap">D'Addario EXL</span>
+            <span class="flex flex-wrap items-center justify-center gap-1">
+              <span class="px-1.5 py-0.5 rounded bg-[#B4FF00]/15 border border-[#B4FF00]/80 text-[10px] font-bold text-[#CCFF33] leading-none whitespace-nowrap" title="Ernie Ball Slinky Nickel Wound shares EXL static tension profile">≈ Ernie Ball</span>
+              <span class="px-1.5 py-0.5 rounded bg-[#FF7A00]/15 border border-[#FF8C1A]/85 text-[10px] font-bold text-[#FFB057] leading-none whitespace-nowrap" title="Elixir Optiweb/Nanoweb/Polyweb Electric shares EXL profile (MAE 0.50 lb; 8-str .054-.074w ~3-5% firmer)">≈ Elixir</span>
+            </span>
+          </button>
+          <button type="button" data-brand="daddario_nyxl" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
+            <span class="text-xs font-extrabold tracking-tight leading-tight whitespace-nowrap">D'Addario NYXL</span>
+          </button>
+          <button type="button" data-brand="otl" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
+            <span class="text-[11.5px] sm:text-xs font-extrabold tracking-tight leading-tight">The String Source</span>
+          </button>
+          <button type="button" data-brand="stringjoy" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
+            <span class="text-[11.5px] sm:text-xs font-extrabold tracking-tight leading-tight">Stringjoy (Signatures)</span>
+          </button>
+          <button type="button" data-brand="newtone" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
+            <span class="text-[11.5px] sm:text-xs font-extrabold tracking-tight leading-tight whitespace-nowrap">Newtone Custom</span>
+          </button>
+        </div>
       </div>
+      <div id="g_exlApproxNotice" class="px-3 py-1.5 rounded-lg bg-[#A855F7]/10 border border-[#C04CFF]/30 text-[11px] text-[#E9D5FF] leading-snug" data-i18n="exlApproxNotice">Tension approximates Ernie Ball &amp; Elixir. Available gauges follow D'Addario's lineup and may not all be offered by Ernie Ball or Elixir.</div>
     </section>
 
     <!-- Newtone Custom Guitar Configurator Panel (SKU: NS-CU · Ball End Only · 6-9 Str) -->
@@ -903,7 +900,7 @@
 
           <!-- 2. String Count (4, 5, 6) > 3. Tuning Preset & Transpose -->
           <div class="grid grid-cols-1 md:grid-cols-12 gap-3 pt-0.5">
-            <div class="md:col-span-4">
+            <div class="md:col-span-5">
               <label data-i18n="lblStringCount" class="block text-[11px] font-semibold uppercase tracking-wider text-[#A5AAB6] mb-1.5">String Count (Bass)</label>
               <div id="b_stringCountButtons" data-i18n-help="helpStringCount" data-help="현 수 선택: 4현~7현 베이스 레이아웃과 튜닝/멀티스케일 기본값을 전환합니다." class="grid grid-cols-4 rounded-lg bg-[#111214] border border-[#32353D] divide-x divide-[#32353D]">
                 <button type="button" data-count="4" class="count-btn py-2 text-xs font-extrabold mono transition">4-Str</button>
@@ -912,7 +909,7 @@
                 <button type="button" data-count="7" class="count-btn py-2 text-xs font-extrabold mono transition">7-Str</button>
               </div>
             </div>
-            <div class="md:col-span-8">
+            <div class="md:col-span-7">
               <label for="b_tuningPreset" data-i18n="lblTuningPreset" class="block text-[11px] font-semibold uppercase tracking-wider text-[#A5AAB6] mb-1.5">Tuning Preset &amp; Transpose</label>
               <div class="flex gap-1.5">
                 <select id="b_tuningPreset" data-i18n-help="helpTuningPreset" data-help="튜닝 프리셋: 4/5/6현 스탠다드, 드롭, 다운튜닝 프리셋을 선택합니다." class="flex-1 min-w-0 bg-[#111214] border border-[#2B2D33] rounded-lg px-2.5 py-2 text-xs text-[#F1F3F5] focus:outline-none focus:border-[#E5B23D]"></select>
@@ -936,36 +933,45 @@
         </div>
       </section>
 
-      <!-- Dual-Manufacturer String Engine Strip (D'Addario vs Newtone Custom Bass) -->
-      <section class="studio-card rounded-2xl px-3.5 sm:px-4 py-3 space-y-2.5">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-          <div class="flex items-center gap-2 flex-wrap">
+      <!-- Unified 5-Engine Row (Matching Guitar Strip: EXL / NYXL / Chromes / Stringjoy / Newtone Custom) -->
+      <section class="studio-card rounded-2xl px-3.5 sm:px-4 py-2.5 space-y-2.5">
+        <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-2">
+          <div class="flex items-center justify-between xl:justify-start gap-2 shrink-0">
             <label data-i18n="lblBrandSeries" class="text-[11px] font-semibold uppercase tracking-wider text-[#A5AAB6] whitespace-nowrap shrink-0">String Engine</label>
-            <div id="b_engineMfrButtons" data-i18n-help="helpEngineMfr" data-help="제조사 엔진 전환: D'Addario 3대 시리즈 엔진과 Newtone Strings 커스텀 베이스 전용 엔진을 분리 운영합니다." class="grid grid-cols-2 rounded-lg bg-[#111214] border border-[#32353D] p-0.5 gap-0.5 min-w-[260px] sm:min-w-[290px]">
-              <button type="button" data-mfr="daddario" class="mfr-btn px-3 py-1.5 rounded-md text-xs font-extrabold transition">D'Addario</button>
-              <button type="button" data-mfr="newtone" class="mfr-btn px-3 py-1.5 rounded-md text-xs font-extrabold transition">Newtone Custom</button>
-            </div>
+            <span id="b_enginePhysicsBadge" class="text-[10.5px] mono text-[#A5AAB6] xl:hidden"></span>
           </div>
-          <span id="b_enginePhysicsBadge" class="text-[10.5px] mono text-[#A5AAB6]"></span>
+          <div id="b_brandButtons" data-i18n-help="helpBrands" data-help="Brand String Engine: Select D'Addario (EXL, NYXL, Chromes), Stringjoy Signatures, or Newtone Custom Bass." class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 items-stretch gap-2 w-full xl:flex-1">
+            <button type="button" data-brand="daddario_exl" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
+              <span class="text-xs font-extrabold tracking-tight leading-tight whitespace-nowrap">D'Addario EXL</span>
+              <span class="flex flex-wrap items-center justify-center gap-1">
+                <span class="px-1.5 py-0.5 rounded bg-[#B4FF00]/15 border border-[#B4FF00]/80 text-[10px] font-bold text-[#CCFF33] leading-none whitespace-nowrap" title="Ernie Ball Slinky Nickel Wound Bass approximates EXL static tension">≈ Ernie Ball</span>
+                <span class="px-1.5 py-0.5 rounded bg-[#FF7A00]/15 border border-[#FF8C1A]/85 text-[10px] font-bold text-[#FFB057] leading-none whitespace-nowrap" title="Elixir NANOWEB Nickel Bass approximates EXL static tension">≈ Elixir</span>
+              </span>
+            </button>
+            <button type="button" data-brand="daddario_nyxl" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
+              <span class="text-xs font-extrabold tracking-tight leading-tight whitespace-nowrap">D'Addario NYXL</span>
+              <span class="text-[10px] font-semibold opacity-80 leading-none whitespace-nowrap">[Roundwound]</span>
+            </button>
+            <button type="button" data-brand="daddario_chromes" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
+              <span class="text-xs font-extrabold tracking-tight leading-tight whitespace-nowrap">D'Addario Chromes</span>
+              <span class="text-[10px] font-semibold opacity-80 leading-none whitespace-nowrap">[Flatwound]</span>
+            </button>
+            <button type="button" data-brand="stringjoy_signatures" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
+              <span class="text-[11.5px] sm:text-xs font-extrabold tracking-tight leading-tight">Stringjoy (Signatures)</span>
+              <span class="text-[10px] font-semibold opacity-80 leading-none whitespace-nowrap">[Roundwound]</span>
+            </button>
+            <button type="button" data-brand="newtone" class="brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center">
+              <span class="text-[11.5px] sm:text-xs font-extrabold tracking-tight leading-tight whitespace-nowrap">Newtone Custom</span>
+              <span class="text-[10px] font-semibold opacity-80 leading-none whitespace-nowrap">[Roundwound]</span>
+            </button>
+          </div>
         </div>
 
-        <!-- D'Addario 3-Series Sub-Selector -->
+        <div id="b_exlApproxNotice" class="px-3 py-1.5 rounded-lg bg-[#A855F7]/10 border border-[#C04CFF]/30 text-[11px] text-[#E9D5FF] leading-snug" data-i18n="exlApproxNotice">Static tension approximates Ernie Ball &amp; Elixir. Listed gauges follow D'Addario's lineup and may not all be available from Ernie Ball or Elixir.</div>
+
+        <!-- Brand Sub-Drawer (Roundwound vs Flatwound Guide) -->
         <div id="b_daddarioEnginePanel">
-          <div id="b_brandButtons" data-i18n-help="helpBrands" data-help="다다리오 시리즈 엔진: String Tension Pro 단위중량(UW) 테이블과 Fretnation/공식 낱줄 지원 게이지를 시리즈별로 분리 적용합니다." class="grid grid-cols-1 sm:grid-cols-3 gap-2 w-full">
-            <button type="button" data-brand="daddario_exl" class="brand-btn h-[64px] w-full px-3.5 py-2 rounded-xl border-2 transition flex flex-col justify-center items-start gap-0.5 text-left">
-              <span class="text-xs font-extrabold tracking-tight leading-tight">D'Addario XL Nickel (EXL)</span>
-              <span class="text-[10px] opacity-80 leading-tight">Nickel Plated Steel · Roundwound (.018P–.170T)</span>
-            </button>
-            <button type="button" data-brand="daddario_nyxl" class="brand-btn h-[64px] w-full px-3.5 py-2 rounded-xl border-2 transition flex flex-col justify-center items-start gap-0.5 text-left">
-              <span class="text-xs font-extrabold tracking-tight leading-tight">D'Addario NYXL Bass</span>
-              <span class="text-[10px] opacity-80 leading-tight">High-Carbon NY Steel · Roundwound (.032–.170MS)</span>
-            </button>
-            <button type="button" data-brand="daddario_chromes" class="brand-btn h-[64px] w-full px-3.5 py-2 rounded-xl border-2 transition flex flex-col justify-center items-start gap-0.5 text-left">
-              <span class="text-xs font-extrabold tracking-tight leading-tight">D'Addario Chromes (ECB)</span>
-              <span class="text-[10px] opacity-80 leading-tight">Stainless Ribbon · Flatwound (.032–.132SL)</span>
-            </button>
-          </div>
-          <div class="mt-2">
+          <div>
             <details id="b_drawerGuideWound" class="studio-card rounded-2xl overflow-hidden group border border-[#2F333D]">
           <summary class="px-3.5 py-2.5 flex items-center justify-between gap-2 cursor-pointer select-none list-none hover:bg-[#23252A]/60 transition [&::-webkit-details-marker]:hidden">
             <div class="flex items-center gap-2 min-w-0">
@@ -1173,13 +1179,14 @@
         <div class="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-2.5">
           <div class="flex flex-wrap items-center gap-2">
             <div class="flex items-center gap-2">
-              <span data-i18n="factoryTitle" class="font-bold uppercase tracking-wider text-[11px] text-[#60A5FA]">D'Addario Factory Sets</span>
-              <span id="b_factoryCountTag" class="text-[11px] text-[#A5AAB6] mono">49 Official Sets</span>
+              <span data-i18n="factoryTitle" class="font-bold uppercase tracking-wider text-[11px] text-[#60A5FA]">Factory Bass Sets</span>
+              <span id="b_factoryCountTag" class="text-[11px] text-[#A5AAB6] mono">75 Official Sets</span>
             </div>
-            <select id="b_factoryBrandFilter" data-i18n-help="helpFactoryBrand" data-help="기성 세트 시리즈 필터: EXL(XL Nickel), NYXL, Chromes(Flatwound) 기성 세트를 필터링합니다." class="bg-[#111214] border border-[#2B2D33] rounded-lg px-2.5 py-1.5 text-[11px] font-semibold text-[#F1F3F5] focus:outline-none focus:border-[#E5B23D]">
-              <option value="daddario_exl">XL Nickel / EXL (27)</option>
-              <option value="daddario_nyxl">NYXL Bass (13)</option>
-              <option value="daddario_chromes">Chromes Flatwound (9)</option>
+            <select id="b_factoryBrandFilter" data-i18n-help="helpFactoryBrand" data-help="기성 세트 시리즈 필터: D'Addario(EXL/NYXL/Chromes) 및 Stringjoy Signatures 공식 기성 세트를 필터링합니다." class="bg-[#111214] border border-[#2B2D33] rounded-lg px-2.5 py-1.5 text-[11px] font-semibold text-[#F1F3F5] focus:outline-none focus:border-[#E5B23D]">
+              <option value="daddario_exl">D'Addario EXL (25)</option>
+              <option value="daddario_nyxl">D'Addario NYXL (13)</option>
+              <option value="daddario_chromes">D'Addario Chromes (9)</option>
+              <option value="stringjoy_signatures">Stringjoy — Signatures (28)</option>
             </select>
             <div id="b_factoryCountButtons" class="inline-flex rounded-lg bg-[#111214] border border-[#2B2D33] p-0.5 gap-0.5">
               <button type="button" data-fcnt="all" class="fcnt-btn px-2 py-0.5 rounded text-[11px] font-bold transition">All</button>
@@ -1522,9 +1529,9 @@
     function getInitialLang() {
       try {
         const v = localStorage.getItem(LANG_KEY) || localStorage.getItem('pbstl_lang') || localStorage.getItem('pstl_lang');
-        return (v && ['en', 'es', 'ko'].includes(v)) ? v : 'ko';
+        return (v && ['en', 'es', 'ko'].includes(v)) ? v : 'en';
       } catch {
-        return 'ko';
+        return 'en';
       }
     }
 
@@ -1719,6 +1726,7 @@
         btnCompare: 'Compare Brands',
         helpPrefix: 'Help',
         lblBrandSeries: 'Brand / Series (Verified Gauge Limits & Engine)',
+        exlApproxNotice: "Static tension approximates Ernie Ball & Elixir. Listed gauges follow D'Addario's lineup and may not all be available from Ernie Ball or Elixir.",
         lblStringCount: 'String Count (Guitar)',
         lblTuningPreset: 'Tuning Preset & Transpose',
         lblTypeTuning: 'Type Tuning (Lowest → Highest String)',
@@ -1931,6 +1939,7 @@
         btnCompare: 'Comparar Marcas',
         helpPrefix: 'Ayuda',
         lblBrandSeries: 'Marca / Serie (Motor de Tensión y Límites Reales)',
+        exlApproxNotice: "La tensión estática aproxima a Ernie Ball y Elixir. Los calibres listados siguen el catálogo de D'Addario y pueden no estar todos disponibles en Ernie Ball o Elixir.",
         lblStringCount: 'Cuerdas (Guitarra)',
         lblTuningPreset: 'Afinación y Transposición',
         lblTypeTuning: 'Escribir Afinación (Grave → Aguda)',
@@ -2142,6 +2151,7 @@
         btnCompare: '브랜드 장력 비교',
         helpPrefix: '도움말',
         lblBrandSeries: '브랜드 / 시리즈 (실측 장력 엔진 및 게이지 한계)',
+        exlApproxNotice: "정적 장력은 Ernie Ball·Elixir와 근사치이며, 표시되는 게이지 목록은 D'Addario 기준이므로 Ernie Ball이나 Elixir에서는 일부 게이지를 지원하지 않을 수 있습니다.",
         lblStringCount: '현 수 (기타)',
         lblTuningPreset: '튜닝 프리셋 & 조옮김',
         lblTypeTuning: '튜닝 직접 입력 (저음현 → 고음현)',
@@ -4105,6 +4115,9 @@
         }`;
       });
 
+      const gExlNote = doc.getElementById('g_exlApproxNotice');
+      if (gExlNote) gExlNote.classList.toggle('hidden', state.brand !== 'daddario_exl');
+
       // Prominent Active Engine Badge in Analyzer Header
       const gEngBadge = doc.getElementById('g_analyzerActiveEngineBadge');
       if (gEngBadge) {
@@ -4131,12 +4144,12 @@
 
       // Scale mode toggle (distinct border colors: Single=Gold, Multiscale=Cyan; unselected noticeably dimmer)
       const isMulti = state.scaleMode === 'multi';
-      doc.getElementById('g_btnModeSingle').className = `px-2.5 py-1 rounded-md text-[11px] font-bold border transition ${
+      doc.getElementById('g_btnModeSingle').className = `px-2.5 py-1 rounded-md text-[11px] font-bold border transition whitespace-nowrap ${
         !isMulti
           ? 'bg-[#E5B23D]/20 border-[#E5B23D] text-[#FDE68A] shadow-sm'
           : 'bg-transparent border-transparent text-[#6E6E73]/65 hover:text-[#A1A1AA]'
       }`;
-      doc.getElementById('g_btnModeMulti').className = `px-2.5 py-1 rounded-md text-[11px] font-bold border transition ${
+      doc.getElementById('g_btnModeMulti').className = `px-2.5 py-1 rounded-md text-[11px] font-bold border transition whitespace-nowrap ${
         isMulti
           ? 'bg-[#38BDF8]/20 border-[#38BDF8] text-[#7DD3FC] shadow-sm'
           : 'bg-transparent border-transparent text-[#6E6E73]/65 hover:text-[#A1A1AA]'
@@ -6534,7 +6547,8 @@
 
         btnApply: "적용",
 
-        lblBrandSeries: "다다리오 스트링 엔진",
+        lblBrandSeries: "스트링 엔진",
+        exlApproxNotice: "정적 장력은 Ernie Ball·Elixir와 근사치이며, 표시되는 게이지 목록은 D'Addario 기준이므로 Ernie Ball이나 Elixir에서는 일부 게이지를 지원하지 않을 수 있습니다.",
 
         lblAutoSelect: "밸런스 최적화",
 
@@ -6825,7 +6839,7 @@
 
         btnApply: "Apply",
 
-        lblBrandSeries: "D'Addario String Engine",
+        lblBrandSeries: "String Engine",
 
         lblAutoSelect: "Balance Optimizer",
 
@@ -6859,7 +6873,8 @@
 
         lowLimitBadge: "⚠ Below Pitch-Stability Floor",
 
-        factoryTitle: "D'Addario Factory Sets",
+        factoryTitle: "Factory Bass Sets",
+        exlApproxNotice: "Static tension approximates Ernie Ball & Elixir. Listed gauges follow D'Addario's lineup and may not all be available from Ernie Ball or Elixir.",
 
         btnLoadSet: "Load Set",
 
@@ -7071,7 +7086,7 @@
 
         helpApplyTuning: "Apply the typed custom tuning immediately.",
 
-        helpBrands: "D'Addario Series Engine: Select EXL, NYXL, or Chromes String Tension Pro unit-weight tables.",
+        helpBrands: "Brand String Engine: Select D'Addario (EXL, NYXL, Chromes) or Stringjoy Signatures verified unit-weight tables.",
 
         helpAutoSelect: "Balance Optimizer: When ON, automatically selects gauges for your 1st-step style and 2nd-step tension tier.",
 
@@ -7116,7 +7131,7 @@
 
         btnApply: "Aplicar",
 
-        lblBrandSeries: "Motor de Cuerdas D'Addario",
+        lblBrandSeries: "Motor de Cuerdas",
 
         lblAutoSelect: "Optimizador de Balance",
 
@@ -7150,7 +7165,8 @@
 
         lowLimitBadge: "⚠ Debajo del Límite de Estabilidad",
 
-        factoryTitle: "Juegos de Fábrica D'Addario",
+        factoryTitle: "Juegos de Fábrica",
+        exlApproxNotice: "La tensión estática aproxima a Ernie Ball y Elixir. Los calibres listados siguen el catálogo de D'Addario y pueden no estar todos disponibles en Ernie Ball o Elixir.",
 
         btnLoadSet: "Cargar Juego",
 
@@ -7362,7 +7378,7 @@
 
         helpApplyTuning: "Aplica inmediatamente la afinación personalizada.",
 
-        helpBrands: "Motor D'Addario: Selecciona las tablas UW de String Tension Pro para EXL, NYXL o Chromes.",
+        helpBrands: "Motor de Cuerdas: Selecciona tablas UW verificadas de D'Addario (EXL, NYXL, Chromes) o Stringjoy Signatures.",
 
         helpAutoSelect: "Optimizador de Balance: Al activarlo, elige calibres según tu técnica y nivel de tensión.",
 
@@ -7396,7 +7412,7 @@
       ntTaperNa: "≤.050 불가",
       ntBatchCustomTitle: "Newtone 커스텀 테이퍼 길이 (직접 입력)",
       ntBatchAutoTitle: "Newtone 커스텀 테이퍼 길이 (자동 산출)",
-      helpEngineMfr: "제조사 엔진 전환: D'Addario 3대 시리즈 엔진과 Newtone Strings 커스텀 베이스 전용 엔진을 분리 운영합니다.",
+      helpEngineMfr: "제조사 엔진 전환: D'Addario · Stringjoy 브랜드 엔진과 Newtone Custom 베이스 전용 엔진을 전환합니다.",
       helpNtType: "Newtone 타입: Diamond(드롭 튜닝 및 .145\" 초과 게이지 권장) / Platinum(미세 와운드·부드러운 터치 및 약 +3.5% 높은 장력).",
       helpNtCore: "코어 형태: Hex Core(×1.000) vs Round Core(원형 단면적 비 반영 약 -1.5%~-2.2%).",
       helpNtWrap: "와운드 재질: Nickel Plated Steel(×1.000), Stainless Steel(약 -1.2%).",
@@ -7425,7 +7441,7 @@
       ntTaperNa: "≤.050 N/A",
       ntBatchCustomTitle: "Newtone Custom Ball-End to Nut (Manual)",
       ntBatchAutoTitle: "Newtone Custom Taper Length (Auto)",
-      helpEngineMfr: "Switch manufacturer engine between D'Addario 3-series and Newtone Strings Custom Bass Configurator.",
+      helpEngineMfr: "Switch manufacturer engine between D'Addario / Stringjoy brand engines and Newtone Custom Bass Configurator.",
       helpNtType: "Newtone Type: Diamond (drop tuning & >.145\") vs Platinum (finer wrap, smoother feel, +3.4%–3.8% higher tension).",
       helpNtCore: "Core Geometry: Hex Core (×1.000) vs Round Core (-1.5% to -2.2% core cross-section factor).",
       helpNtWrap: "Wrapping Material: NPS (×1.000), Stainless Steel (~-1.2%).",
@@ -7454,7 +7470,7 @@
       ntTaperNa: "≤.050 N/D",
       ntBatchCustomTitle: "Newtone Bola a Cejuela (Manual)",
       ntBatchAutoTitle: "Newtone Longitud de Taper (Auto)",
-      helpEngineMfr: "Cambia entre el motor de 3 series D'Addario y el configurador personalizado Newtone Strings.",
+      helpEngineMfr: "Cambia entre los motores de marca D'Addario / Stringjoy y el configurador personalizado Newtone Custom.",
       helpNtType: "Tipo Newtone: Diamond (Drop y >.145\") o Platinum (entorchado fino, +3.4%–3.8% tensión).",
       helpNtCore: "Núcleo: Hexagonal (×1.000) o Redondo (-1.5% a -2.2%).",
       helpNtWrap: "Material: NPS (×1.000), Inoxidable (~-1.2%), Bronce Fosforado (acústico, ~+10%).",
@@ -7703,6 +7719,19 @@
       superlong:  { key: 'superlong',  label: 'Super Long', taperIn: 38.000, mm: 965.2,  recScale: '35"+' },
       multiscale: { key: 'multiscale', label: 'Multiscale', taperIn: 39.500, mm: 1003.3, recScale: '34"–37" MS', taperE: 39.250, taperB: 39.500, taperHigh: 36.875 }
     };
+    // Official Stringjoy Signatures Bass Ball-End-to-Taper Lengths (stringjoy.com/faqs & Fanned Fret product specs)
+    const STRINGJOY_TAPER_SPECS = {
+      short:      { key: 'short',      label: 'Short',       taperIn: 32.750, mm: 831.9,  recScale: '29"–30"' },
+      medium:     { key: 'medium',     label: 'Medium',      taperIn: 34.500, mm: 876.3,  recScale: '31"–32"' },
+      long:       { key: 'long',       label: 'Long',        taperIn: 37.100, mm: 942.3,  recScale: '34"–35"' },
+      superlong:  { key: 'superlong',  label: 'Extra Long',  taperIn: 38.500, mm: 977.9,  recScale: '35"–36"' },
+      multiscale: { key: 'multiscale', label: 'Fanned Fret', taperIn: 39.250, mm: 997.0,  recScale: 'Up to 37" FF' }
+    };
+    function getTaperSpecForBrand(taperKey, brandKey = null) {
+      const b = brandKey || (typeof state !== 'undefined' ? state.brand : 'daddario_exl');
+      const table = b === 'stringjoy_signatures' ? STRINGJOY_TAPER_SPECS : TAPER_SPECS;
+      return table[taperKey] || table.long;
+    }
 
     // Hipshot Official 5-Bridge CAD PDF + Real-World Photo Calibrated Dataset
     // Recalibrated against real-world D'Addario Super Long .130" (38.00") fit on 35" Euro LT 5 & 37" NS Dimension 5:
@@ -7777,8 +7806,15 @@
       return getActiveMountSpec().totalIn;
     }
 
-    function getMaxInstallableScale(taperKey, gauge = 0.105) {
+    function getMaxInstallableScale(taperKey, gauge = 0.105, brandKey = null) {
       const ov = getOverheadIn();
+      const b = brandKey || (typeof state !== 'undefined' ? state.brand : 'daddario_exl');
+      if (b === 'stringjoy_signatures') {
+        // Stringjoy FAQ: .060 and under are Universal Scale (no nut-end taper, 48" wound); .065+ use scale taper
+        if (gauge <= 0.060 + 1e-6) return Math.max(0, 44.0 - ov);
+        const sjSpec = STRINGJOY_TAPER_SPECS[taperKey] || STRINGJOY_TAPER_SPECS.long;
+        return Math.max(0, sjSpec.taperIn - ov);
+      }
       if (taperKey === 'multiscale') {
         const tIn = gauge >= 0.125 ? 39.500 : (gauge >= 0.095 ? 39.250 : 36.875);
         return Math.max(0, tIn - ov);
@@ -7998,6 +8034,33 @@
         singles: [
           ...buildSingleEntries([0.032,0.040,0.045,0.050,0.055,0.060,0.065,0.070,0.075,0.080,0.085,0.090,0.095,0.100,0.105,0.110,0.132], 'long', 'CB', ''),
           ...buildSingleEntries([0.040,0.045,0.065,0.080,0.095,0.132], 'superlong', 'CB', 'SL')
+        ]
+      },
+      stringjoy_signatures: {
+        name: "Stringjoy (Signatures)",
+        shortName: "Stringjoy Signatures",
+        accent: '#2E7BFF',
+        // Exact y.bassNickel unit weight (lb/in) table extracted verbatim from tension.stringjoy.com (main.4e22ff30.chunk.js)
+        // Formula: T = UW * (2 * L * f)^2 / 386.4 across all 27 official bass gauges (.025 to .165)
+        uwTable: {
+          0.025: 0.00014277, 0.030: 0.00018173, 0.035: 0.00022576, 0.040: 0.00029254,
+          0.045: 0.00039025, 0.050: 0.00044866, 0.055: 0.00054649, 0.060: 0.00065431,
+          0.065: 0.00077758, 0.070: 0.00087143, 0.075: 0.00099196, 0.080: 0.00124296,
+          0.085: 0.00136441, 0.090: 0.00150277, 0.095: 0.00177657, 0.100: 0.00186258,
+          0.105: 0.00207884, 0.110: 0.002197832, 0.115: 0.00241806, 0.120: 0.00274276,
+          0.125: 0.00303173, 0.130: 0.00338012, 0.135: 0.00351012, 0.140: 0.00364617,
+          0.145: 0.00386569, 0.155: 0.00411509, 0.165: 0.00438057
+        },
+        uwCoeffAnchors: [
+          [0.025, 0.22843], [0.035, 0.18429], [0.045, 0.19272], [0.065, 0.18404],
+          [0.080, 0.19421], [0.105, 0.18856], [0.130, 0.20001], [0.145, 0.18386], [0.165, 0.16090]
+        ],
+        singles: [
+          ...buildSingleEntries([0.045,0.050,0.065,0.070,0.080,0.085,0.100,0.105], 'short', 'SJB', 'S'),
+          ...buildSingleEntries([0.045,0.050,0.065,0.070,0.080,0.085,0.100,0.105], 'medium', 'SJB', 'M'),
+          ...buildSingleEntries([0.025,0.030,0.035,0.040,0.045,0.050,0.055,0.060,0.065,0.070,0.075,0.080,0.085,0.090,0.095,0.100,0.105,0.110,0.115,0.120,0.125,0.130,0.135,0.140,0.145,0.155,0.165], 'long', 'SJB', ''),
+          ...buildSingleEntries([0.025,0.030,0.035,0.040,0.045,0.050,0.055,0.060,0.065,0.070,0.075,0.080,0.085,0.090,0.095,0.100,0.105,0.110,0.115,0.120,0.125,0.130,0.135,0.140,0.145,0.155,0.165], 'superlong', 'SJB', 'XL'),
+          ...buildSingleEntries([0.035,0.045,0.050,0.060,0.065,0.080,0.085,0.105,0.110,0.130,0.135,0.140,0.145,0.155,0.165], 'multiscale', 'SJB', 'FF')
         ]
       }
     };
@@ -8232,7 +8295,39 @@
       { id: 'ECB81SL',   brand: 'daddario_chromes', count: 4, taper: 'superlong', name: 'ECB81SL Regular Light',        gauges: [0.045,0.065,0.080,0.100] },
       // --- Chromes Flatwound 5-String (2 Sets) ---
       { id: 'ECB81-5',   brand: 'daddario_chromes', count: 5, taper: 'long',      name: 'ECB81-5 Regular Light',        gauges: [0.045,0.065,0.080,0.100,0.132] },
-      { id: 'ECB81-5SL', brand: 'daddario_chromes', count: 5, taper: 'superlong', name: 'ECB81-5SL Regular Light',      gauges: [0.045,0.065,0.080,0.100,0.132] }
+      { id: 'ECB81-5SL', brand: 'daddario_chromes', count: 5, taper: 'superlong', name: 'ECB81-5SL Regular Light',      gauges: [0.045,0.065,0.080,0.100,0.132] },
+
+      // --- Stringjoy Signatures Bass 4-String (16 Sets) ---
+      { id: 'SJB4_SS_45100', brand: 'stringjoy_signatures', count: 4, taper: 'short',      name: '45–100 Short Scale Super Light',    gauges: [0.045,0.065,0.080,0.100] },
+      { id: 'SJB4_SS_45105', brand: 'stringjoy_signatures', count: 4, taper: 'short',      name: '45–105 Short Scale Light',          gauges: [0.045,0.065,0.085,0.105] },
+      { id: 'SJB4_SS_50105', brand: 'stringjoy_signatures', count: 4, taper: 'short',      name: '50–105 Short Scale Medium',         gauges: [0.050,0.070,0.085,0.105] },
+      { id: 'SJB4_MS_45100', brand: 'stringjoy_signatures', count: 4, taper: 'medium',     name: '45–100 Medium Scale Super Light',   gauges: [0.045,0.065,0.080,0.100] },
+      { id: 'SJB4_MS_45105', brand: 'stringjoy_signatures', count: 4, taper: 'medium',     name: '45–105 Medium Scale Light',         gauges: [0.045,0.065,0.085,0.105] },
+      { id: 'SJB4_MS_50105', brand: 'stringjoy_signatures', count: 4, taper: 'medium',     name: '50–105 Medium Scale Medium',        gauges: [0.050,0.070,0.085,0.105] },
+      { id: 'SJB4_LS_4095',  brand: 'stringjoy_signatures', count: 4, taper: 'long',       name: '40–95 Long Scale Extra Light',      gauges: [0.040,0.060,0.075,0.095] },
+      { id: 'SJB4_LS_45100', brand: 'stringjoy_signatures', count: 4, taper: 'long',       name: '45–100 Long Scale Super Light',     gauges: [0.045,0.065,0.080,0.100] },
+      { id: 'SJB4_LS_45105', brand: 'stringjoy_signatures', count: 4, taper: 'long',       name: '45–105 Long Scale Light',           gauges: [0.045,0.065,0.085,0.105] },
+      { id: 'SJB4_LS_50105', brand: 'stringjoy_signatures', count: 4, taper: 'long',       name: '50–105 Long Scale Medium',          gauges: [0.050,0.070,0.085,0.105] },
+      { id: 'SJB4_LS_55110', brand: 'stringjoy_signatures', count: 4, taper: 'long',       name: '55–110 Long Scale Heavy',           gauges: [0.055,0.075,0.090,0.110] },
+      { id: 'SJB4_XL_45105', brand: 'stringjoy_signatures', count: 4, taper: 'superlong',  name: '45–105 Extra Long Scale Light',     gauges: [0.045,0.065,0.085,0.105] },
+      { id: 'SJB4_XL_50105', brand: 'stringjoy_signatures', count: 4, taper: 'superlong',  name: '50–105 Extra Long Scale Medium',    gauges: [0.050,0.070,0.085,0.105] },
+      { id: 'SJB4_XL_55110', brand: 'stringjoy_signatures', count: 4, taper: 'superlong',  name: '55–110 Extra Long Scale Heavy',     gauges: [0.055,0.075,0.090,0.110] },
+      { id: 'SJB4_FF_45105', brand: 'stringjoy_signatures', count: 4, taper: 'multiscale', name: '45–105 Fanned Fret Light',          gauges: [0.045,0.060,0.080,0.105] },
+      { id: 'SJB4_FF_50110', brand: 'stringjoy_signatures', count: 4, taper: 'multiscale', name: '50–110 Fanned Fret Heavy',          gauges: [0.050,0.065,0.085,0.110] },
+      // --- Stringjoy Signatures Bass 5-String (8 Sets) ---
+      { id: 'SJB5_LS_45125', brand: 'stringjoy_signatures', count: 5, taper: 'long',       name: '45–125 Long Scale Super Light',     gauges: [0.045,0.065,0.080,0.100,0.125] },
+      { id: 'SJB5_LS_45130', brand: 'stringjoy_signatures', count: 5, taper: 'long',       name: '45–130 Long Scale Light',           gauges: [0.045,0.065,0.085,0.105,0.130] },
+      { id: 'SJB5_LS_50130', brand: 'stringjoy_signatures', count: 5, taper: 'long',       name: '50–130 Long Scale Medium',          gauges: [0.050,0.070,0.085,0.105,0.130] },
+      { id: 'SJB5_LS_55135', brand: 'stringjoy_signatures', count: 5, taper: 'long',       name: '55–135 Long Scale Heavy',           gauges: [0.055,0.075,0.090,0.110,0.135] },
+      { id: 'SJB5_XL_45130', brand: 'stringjoy_signatures', count: 5, taper: 'superlong',  name: '45–130 Extra Long Scale Light',     gauges: [0.045,0.065,0.085,0.105,0.130] },
+      { id: 'SJB5_XL_50130', brand: 'stringjoy_signatures', count: 5, taper: 'superlong',  name: '50–130 Extra Long Scale Medium',    gauges: [0.050,0.070,0.085,0.105,0.130] },
+      { id: 'SJB5_FF_45130', brand: 'stringjoy_signatures', count: 5, taper: 'multiscale', name: '45–130 Fanned Fret Light',          gauges: [0.045,0.060,0.080,0.105,0.130] },
+      { id: 'SJB5_FF_50135', brand: 'stringjoy_signatures', count: 5, taper: 'multiscale', name: '50–135 Fanned Fret Heavy',          gauges: [0.050,0.065,0.085,0.110,0.135] },
+      // --- Stringjoy Signatures Bass 6-String (4 Sets) ---
+      { id: 'SJB6_LS_30130', brand: 'stringjoy_signatures', count: 6, taper: 'long',       name: '30–130 Long Scale Light',           gauges: [0.030,0.045,0.065,0.085,0.105,0.130] },
+      { id: 'SJB6_XL_30130', brand: 'stringjoy_signatures', count: 6, taper: 'superlong',  name: '30–130 Extra Long Scale Light',     gauges: [0.030,0.045,0.065,0.085,0.105,0.130] },
+      { id: 'SJB6_FF_35130', brand: 'stringjoy_signatures', count: 6, taper: 'multiscale', name: '35–130 Fanned Fret Light',          gauges: [0.035,0.045,0.060,0.080,0.105,0.130] },
+      { id: 'SJB6_FF_35135', brand: 'stringjoy_signatures', count: 6, taper: 'multiscale', name: '35–135 Fanned Fret Heavy',          gauges: [0.035,0.050,0.065,0.085,0.110,0.135] }
     ];
 
     // =========================================================================
@@ -8816,7 +8911,7 @@
       let html = `<option value="">— ${t('selectSetPrefix')} (${filtered.length}) —</option>`;
       filtered.forEach(s => {
         const gStr = s.gauges.map(g => Math.round(g * 1000)).join('-');
-        const tLbl = TAPER_SPECS[s.taper].label;
+        const tLbl = getTaperSpecForBrand(s.taper, s.brand).label;
         html += `<option value="${s.id}">${s.name} [${s.count}-Str · ${tLbl} · ${gStr}]</option>`;
       });
       sel.innerHTML = html;
@@ -8995,10 +9090,10 @@
 
       const btnSingle = doc.getElementById('b_btnModeSingle');
       const btnMulti = doc.getElementById('b_btnModeMulti');
-      btnSingle.className = 'px-2.5 py-1 rounded-md text-[10.5px] font-bold border transition whitespace-nowrap ' +
-        (isSingle ? 'bg-[#E5B23D]/20 text-[#FDE68A] border-[#E5B23D]/60' : 'text-[#A5AAB6] border-transparent hover:text-[#F1F3F5]');
-      btnMulti.className = 'px-2.5 py-1 rounded-md text-[10.5px] font-bold border transition whitespace-nowrap ' +
-        (!isSingle ? 'bg-[#38BDF8]/20 text-[#7DD3FC] border-[#38BDF8]/60' : 'text-[#A5AAB6] border-transparent hover:text-[#F1F3F5]');
+      btnSingle.className = 'px-2.5 py-1 rounded-md text-[11px] font-bold border transition whitespace-nowrap ' +
+        (isSingle ? 'bg-[#E5B23D]/20 border-[#E5B23D] text-[#FDE68A] shadow-sm' : 'bg-transparent border-transparent text-[#6E6E73]/65 hover:text-[#A1A1AA]');
+      btnMulti.className = 'px-2.5 py-1 rounded-md text-[11px] font-bold border transition whitespace-nowrap ' +
+        (!isSingle ? 'bg-[#38BDF8]/20 border-[#38BDF8] text-[#7DD3FC] shadow-sm' : 'bg-transparent border-transparent text-[#6E6E73]/65 hover:text-[#A1A1AA]');
 
       doc.querySelectorAll('.scale-preset-btn').forEach(btn => {
         const val = parseFloat(btn.dataset.scale);
@@ -9070,21 +9165,28 @@
         }
         
       } else {
-        physBadge.textContent = `${SERIES[state.brand].name} · String Tension Pro UW`;
+        physBadge.textContent = state.brand === 'stringjoy_signatures'
+          ? 'Stringjoy (Signatures) · tension.stringjoy.com UW (.025–.165)'
+          : `${SERIES[state.brand].name} · String Tension Pro UW`;
         physBadge.className = 'text-[10.5px] mono text-[#A5AAB6]';
       }
 
-      // Brand buttons
+      // Unified 5-engine buttons (synced with Guitar styling)
       const brandStyles = {
         daddario_exl: 'bg-[#A855F7]/15 border-[#C04CFF] text-[#FAF5FF] shadow-md shadow-[#C04CFF]/30',
         daddario_nyxl: 'bg-[#EC4899]/15 border-[#FF2E9F] text-[#FDF2F8] shadow-md shadow-[#FF2E9F]/30',
-        daddario_chromes: 'bg-violet-500/15 border-violet-400 text-violet-100 shadow-md shadow-violet-500/25'
+        daddario_chromes: 'bg-violet-500/15 border-violet-400 text-violet-100 shadow-md shadow-violet-500/25',
+        stringjoy_signatures: 'bg-[#2563EB]/20 border-[#2E7BFF] text-[#EFF6FF] shadow-md shadow-[#2E7BFF]/35',
+        newtone: 'bg-emerald-500/15 border-emerald-400 text-emerald-100 shadow-md shadow-emerald-500/25'
       };
+      const activeVisualBrand = isNewtone ? 'newtone' : state.brand;
       doc.querySelectorAll('.brand-btn').forEach(btn => {
-        const active = btn.dataset.brand === state.brand;
-        btn.className = 'brand-btn h-[64px] w-full px-3.5 py-2 rounded-xl border-2 transition flex flex-col justify-center items-start gap-0.5 text-left ' +
-          (active ? brandStyles[btn.dataset.brand] : 'bg-[#15161A] border-[#2F333D] text-[#A5AAB6] hover:border-[#525766] hover:text-[#F1F3F5]');
+        const active = btn.dataset.brand === activeVisualBrand;
+        btn.className = 'brand-btn h-[64px] w-full px-3 py-2 rounded-xl border-2 transition flex flex-col justify-center items-center gap-1 text-center ' +
+          (active ? brandStyles[btn.dataset.brand] : 'bg-[#111214] border-[#2B2D33] text-[#A5AAB6] hover:border-[#4B5563] hover:text-[#F1F3F5]');
       });
+      const bExlNote = doc.getElementById('b_exlApproxNotice');
+      if (bExlNote) bExlNote.classList.toggle('hidden', isNewtone || state.brand !== 'daddario_exl');
 
       // Prominent Active Engine Badge in Analyzer Header
       const bEngBadge = doc.getElementById('b_analyzerActiveEngineBadge');
@@ -9099,7 +9201,8 @@
           bMeta = {
             daddario_exl:     { lbl: "D'Addario EXL", dot: 'bg-[#C04CFF]', cls: 'bg-[#A855F7]/20 border-[#C04CFF] text-[#FAF5FF] shadow-sm shadow-[#C04CFF]/30' },
             daddario_nyxl:    { lbl: "D'Addario NYXL", dot: 'bg-[#FF2E9F]', cls: 'bg-[#EC4899]/20 border-[#FF2E9F] text-[#FDF2F8] shadow-sm shadow-[#FF2E9F]/30' },
-            daddario_chromes: { lbl: "D'Addario Chromes", dot: 'bg-violet-400', cls: 'bg-violet-500/20 border-violet-400 text-violet-100 shadow-sm shadow-violet-500/25' }
+            daddario_chromes: { lbl: "D'Addario Chromes", dot: 'bg-violet-400', cls: 'bg-violet-500/20 border-violet-400 text-violet-100 shadow-sm shadow-violet-500/25' },
+            stringjoy_signatures: { lbl: "Stringjoy Signatures", dot: 'bg-[#2E7BFF]', cls: 'bg-[#2563EB]/25 border-[#2E7BFF] text-[#EFF6FF] shadow-sm shadow-[#2E7BFF]/35' }
           }[state.brand] || { lbl: "D'Addario EXL", dot: 'bg-[#C04CFF]', cls: 'bg-[#A855F7]/20 border-[#C04CFF] text-[#FAF5FF]' };
         }
         bEngBadge.className = 'inline-flex items-center gap-2 px-3 py-1 rounded-xl text-xs sm:text-sm font-extrabold tracking-tight border-2 whitespace-nowrap transition ' + bMeta.cls;
@@ -9261,7 +9364,7 @@
         const badgeHtml = matched
           ? `<span class="px-1.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/35 text-emerald-300 font-bold text-[10px]">${matched.short} (+${(matched.taperIn - reqTaperIn).toFixed(2)}")</span>`
           : `<span class="px-1.5 py-0.5 rounded bg-red-500/15 border border-red-500/40 text-red-300 font-bold text-[10px]">>${tiers[tiers.length - 1].taperIn.toFixed(2)}" (Custom)</span>`;
-        const colsCls = tiers.length === 2 ? 'grid-cols-2' : 'grid-cols-2 sm:grid-cols-4';
+        const colsCls = tiers.length === 2 ? 'grid-cols-2' : (tiers.length === 5 ? 'grid-cols-2 sm:grid-cols-5' : 'grid-cols-2 sm:grid-cols-4');
         const chipsHtml = tiers.map(tr => {
           const maxS = Math.max(0, tr.taperIn - ov).toFixed(2);
           const fits = maxScaleOverall <= (tr.taperIn - ov) + 0.005;
@@ -9294,6 +9397,13 @@
           { lbl: 'Med 34.25"', short: 'Med 34.25"', taperIn: 34.25 },
           { lbl: 'Long 37.25"', short: 'Long 37.25"', taperIn: 37.25 },
           { lbl: 'S.Long 38.5"', short: 'S.Long 38.5"', taperIn: 38.50 }
+        ]),
+        renderBrandTaperRow('Stringjoy (Signatures)', 'text-[#60A5FA]', [
+          { lbl: 'Short 32.75"', short: 'Short 32.75"', taperIn: 32.75 },
+          { lbl: 'Med 34.5"', short: 'Med 34.5"', taperIn: 34.50 },
+          { lbl: 'Long 37.1"', short: 'Long 37.1"', taperIn: 37.10 },
+          { lbl: 'Ex.Long 38.5"', short: 'Ex.Long 38.5"', taperIn: 38.50 },
+          { lbl: 'Fanned 39.25"', short: 'Fanned 39.25"', taperIn: 39.25 }
         ])
       ].join('');
 
@@ -9314,13 +9424,13 @@
         fRow.classList.remove('hidden');
         doc.getElementById('b_factorySetActiveName').textContent = activeSet.name;
         doc.getElementById('b_factorySetActiveGauges').textContent = activeSet.gauges.map(g => '.' + String(Math.round(g*1000)).padStart(3,'0')).join(' – ');
-        const tSpec = TAPER_SPECS[activeSet.taper];
+        const tSpec = getTaperSpecForBrand(activeSet.taper, activeSet.brand);
         const tBadge = doc.getElementById('b_factorySetActiveTaper');
         tBadge.textContent = `${tSpec.label} (${tSpec.taperIn}")`;
         tBadge.className = 'px-1.5 py-0.5 rounded text-[10px] font-bold mono border bg-sky-500/15 border-sky-500/35 text-sky-300';
 
         const maxScaleInSet = Math.max(...state.strings.map(s => s.scale));
-        const maxAllowed = getMaxInstallableScale(activeSet.taper, Math.max(...activeSet.gauges));
+        const maxAllowed = getMaxInstallableScale(activeSet.taper, Math.max(...activeSet.gauges), activeSet.brand);
         const fitEl = doc.getElementById('b_factorySetFitBadge');
         if (maxScaleInSet <= maxAllowed + 0.005) {
           fitEl.textContent = `✓ ${t('fitOk')} ${maxScaleInSet.toFixed(2)}" (Max ${maxAllowed.toFixed(2)}")`;
@@ -10223,19 +10333,36 @@
         renderAll();
       });
 
-      // Brand / Series engine switcher
+      // Unified 5-Engine Switcher (EXL / NYXL / Chromes / Stringjoy / Newtone Custom)
       doc.querySelectorAll('.brand-btn').forEach(btn => {
         btn.addEventListener('click', () => {
-          state.brand = btn.dataset.brand;
-          state.factoryBrand = state.brand;
+          const picked = btn.dataset.brand;
           state.activeFactorySetId = null;
-          state.strings.forEach(s => {
-            const match = findClosestSingle(state.brand, s.gauge, null, s.scale);
-            s.gauge = match.gauge;
-            s.sku = match.sku;
-            s.taper = match.taper;
-          });
-          populateFactorySetDropdown();
+          if (picked === 'newtone') {
+            state.engineMfr = 'newtone';
+            const engKey = getActiveEngineKey();
+            state.strings.forEach(s => {
+              const match = findClosestSingle(engKey, s.gauge, null, s.scale);
+              s.gauge = match.gauge;
+              s.sku = match.sku;
+              s.taper = match.taper;
+              s.isPlain = false;
+              if (s.gauge <= 0.050 + 1e-6) s.bridgeTaper = false;
+            });
+          } else {
+            state.engineMfr = 'daddario';
+            state.brand = picked;
+            state.factoryBrand = picked;
+            state.strings.forEach(s => {
+              const match = findClosestSingle(state.brand, s.gauge, null, s.scale);
+              s.gauge = match.gauge;
+              s.sku = match.sku;
+              s.taper = match.taper;
+              s.isPlain = false;
+              s.bridgeTaper = false;
+            });
+            populateFactorySetDropdown();
+          }
           if (state.autoSelectEnabled) runAutoRecommend();
           renderAll();
         });
